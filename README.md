@@ -1,4 +1,7 @@
 ## Hi there 👋
+아무거나
+
+Feature/a 기능 개발 완료
 
 <!--
 **SooBin-Shin/SooBin-Shin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,4 +19,4 @@ Here are some ideas to get you started:
 -->
 
 
-아무거나
+
